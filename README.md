@@ -56,6 +56,6 @@ This program answers those questions for Meridian Health Analytics, a fictional 
 
 ## About the Author
 
-Jonathan W. Doolan is a GRC and compliance analyst focused on healthcare AI governance, with 20 years of legal and compliance experience including corporate counsel roles in financial services and litigation practice in healthcare. He holds a J.D. from the University of Memphis and CompTIA Security+ certification and is an IAPP AIGP candidate.
+Jonathan W. Doolan is a legal domain expert for AI training and evaluation. He spent twenty years as a Tennessee civil litigator, including a corporate counsel year in financial services, then retooled deliberately in cybersecurity and AI governance. He now designs and grades adversarial evaluations of frontier AI models for legal reasoning. He holds a J.D., cum laude, from the University of Memphis and CompTIA Security+ certification, is an IAPP AIGP candidate, and is the author of The Combination Engine (2026).
 
-[LinkedIn](https://www.linkedin.com/in/jonathanwdoolangrc) | [GitHub](https://github.com/Doolanjw)
+[LinkedIn](https://www.linkedin.com/in/jonathanwdoolan) | [GitHub](https://github.com/Doolanjw)
